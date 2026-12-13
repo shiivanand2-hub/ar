@@ -1,6 +1,6 @@
 mark = int(input("Enter your mark: "))
 
-if mark >= 60:
-    print("Pass")
+if mark >= 80:
+    print("WOW")
 else:
     print("Fail")
